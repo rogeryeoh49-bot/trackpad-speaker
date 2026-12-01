@@ -1,12 +1,20 @@
 # Trackpad Speaker
 
-Turn your MacBook’s Force Touch trackpad into a macOS audio output. Trackpad Speaker appears in Sound settings and converts live system audio into trackpad vibrations.
+I made my MacBook’s trackpad play music.
+
+Inspired by [NoSpeaker](https://github.com/os6/nospeaker).
+
+## Download
+
+```sh
+curl -fLO https://github.com/rogeryeoh49-bot/trackpad-speaker/releases/download/v0.1.0/Trackpad-Speaker-v0.1.0-macOS-universal.zip
+```
 
 ## Install
 
 Use a MacBook with a built-in Force Touch trackpad. The prototype was tested on an Apple silicon MacBook Air.
 
-Download the ZIP from [Releases](https://github.com/rogeryeoh49-bot/trackpad-speaker/releases), or clone this repo and run `./build.sh` with Xcode Command Line Tools. Then run the following from the project directory.
+Unzip the download. To build from source, clone this repo and run `./build.sh` with Xcode Command Line Tools. Then run this from the project directory.
 
 ```sh
 sudo ./install.sh
