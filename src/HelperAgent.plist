@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>org.rogeryeoh.trackpad-speaker.helper</string>
+  <key>ProgramArguments</key>
+  <array><string>/Library/Application Support/Trackpad Speaker/trackpad-speaker</string><string>--run</string></array>
+  <key>LimitLoadToSessionType</key><string>Aqua</string>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ProcessType</key><string>Interactive</string>
+  <key>LegacyTimers</key><true/>
+</dict>
+</plist>
